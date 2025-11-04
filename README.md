@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Omar Abdelmureed  
 
-I'm a Frontend Developer specializing in **React.js & Next.js**, building scalable web applications with **TypeScript & GraphQL**.  
+I'm a Frontend Developer specializing in **React.js & Next.js**, building scalable web applications.  
 My focus is on performance optimization, modern UI, and secure code.
 
 ## 🚀 What I Do  
